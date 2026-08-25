@@ -1,0 +1,16 @@
+# Raw datasets are never committed: download them locally into data/<dataset>/
+data/aptos/*
+data/idrid/*
+data/drive/*
+data/messidor/*
+!data/aptos/.gitkeep
+!data/idrid/.gitkeep
+!data/drive/.gitkeep
+!data/messidor/.gitkeep
+
+# Research training artefacts
+Backend/models_research/
+
+# Python
+__pycache__/
+*.py[cod]
